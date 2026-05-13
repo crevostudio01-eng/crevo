@@ -1,0 +1,106 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #F4F3FF; font-family: var(--font-sans); }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; background: #fff; border-bottom: 0.5px solid #CECBF6; }
+.logo { font-size: 18px; font-weight: 500; color: #3C3489; letter-spacing: -0.3px; }
+.logo span { color: #7F77DD; }
+.nav-links { display: flex; gap: 20px; font-size: 13px; }
+.nav-links a { color: #534AB7; text-decoration: none; cursor: pointer; }
+.nav-links a:hover { color: #3C3489; }
+.hero { background: linear-gradient(135deg, #7F77DD 0%, #534AB7 100%); padding: 48px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+.hero-blob1 { position: absolute; width: 180px; height: 180px; background: rgba(255,255,255,0.08); border-radius: 50%; top: -40px; left: -40px; }
+.hero-blob2 { position: absolute; width: 120px; height: 120px; background: rgba(255,255,255,0.06); border-radius: 50%; bottom: -30px; right: -20px; }
+.hero h1 { font-size: 26px; font-weight: 500; color: #fff; margin-bottom: 8px; position: relative; }
+.hero p { font-size: 14px; color: #CECBF6; margin-bottom: 24px; position: relative; }
+.hero-btn { background: #fff; color: #534AB7; border: none; padding: 10px 28px; border-radius: var(--border-radius-md); font-size: 14px; font-weight: 500; cursor: pointer; font-family: var(--font-sans); position: relative; }
+.hero-btn:hover { background: #EEEDFE; }
+.section { padding: 28px 24px; background: #F4F3FF; }
+.section-title { font-size: 15px; font-weight: 500; color: #3C3489; margin-bottom: 16px; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.service-card { background: #fff; border: 0.5px solid #CECBF6; border-radius: var(--border-radius-lg); padding: 18px 16px; }
+.service-icon { font-size: 22px; color: #7F77DD; margin-bottom: 10px; }
+.service-name { font-size: 13px; font-weight: 500; color: #26215C; margin-bottom: 4px; }
+.service-price { font-size: 12px; color: #534AB7; }
+.divider { border: none; border-top: 0.5px solid #CECBF6; }
+.cta-section { background: #fff; padding: 32px 24px; text-align: center; border-top: 3px solid #7F77DD; }
+.cta-title { font-size: 17px; font-weight: 500; color: #26215C; margin-bottom: 6px; }
+.cta-sub { font-size: 13px; color: #534AB7; margin-bottom: 20px; }
+.cta-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 24px; text-align: left; }
+.cta-step { background: #F4F3FF; border-radius: var(--border-radius-md); padding: 14px; }
+.cta-step-num { font-size: 11px; font-weight: 500; color: #7F77DD; margin-bottom: 4px; }
+.cta-step-text { font-size: 12px; color: #26215C; }
+.order-btn { background: #7F77DD; color: #fff; border: none; padding: 12px 36px; border-radius: var(--border-radius-md); font-size: 15px; font-weight: 500; cursor: pointer; font-family: var(--font-sans); }
+.order-btn:hover { background: #534AB7; }
+.footer { padding: 16px 24px; text-align: center; font-size: 12px; color: #7F77DD; background: #26215C; }
+</style>
+
+<h2 class="sr-only">Website CREVO — Jasa Desain Canva</h2>
+
+<div class="nav">
+  <div class="logo">CR<span>EVO</span></div>
+  <div class="nav-links">
+    <a>Layanan</a>
+    <a>Harga</a>
+    <a onclick="openForm()">Pesan</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-blob1"></div>
+  <div class="hero-blob2"></div>
+  <h1>Desain profesional, harga mahasiswa</h1>
+  <p>Jasa desain Canva untuk CV, portofolio, PPT, poster, dan brosur</p>
+  <button class="hero-btn" onclick="openForm()">Pesan Sekarang</button>
+</div>
+
+<div class="section">
+  <div class="section-title">Layanan kami</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-presentation" aria-hidden="true"></i></div>
+      <div class="service-name">PPT / Template Canva</div>
+      <div class="service-price">Rp 800/slide</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-photo" aria-hidden="true"></i></div>
+      <div class="service-name">Poster & Brosur</div>
+      <div class="service-price">Rp 15.000 – 50.000/poster</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-file-text" aria-hidden="true"></i></div>
+      <div class="service-name">CV & Portofolio</div>
+      <div class="service-price">Rp 5.000 – 15.000</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="cta-section">
+  <div class="cta-title">Cara pesan di CREVO</div>
+  <div class="cta-sub">Mudah, cepat, dan langsung diproses tim kami</div>
+  <div class="cta-steps">
+    <div class="cta-step">
+      <div class="cta-step-num">Langkah 1</div>
+      <div class="cta-step-text">Isi form pemesanan dengan detail kebutuhan desainmu</div>
+    </div>
+    <div class="cta-step">
+      <div class="cta-step-num">Langkah 2</div>
+      <div class="cta-step-text">Tim CREVO menghubungi kamu via WhatsApp untuk konfirmasi</div>
+    </div>
+    <div class="cta-step">
+      <div class="cta-step-num">Langkah 3</div>
+      <div class="cta-step-text">Desain dikerjakan dan dikirim sesuai deadline yang disepakati</div>
+    </div>
+  </div>
+  <button class="order-btn" onclick="openForm()">Isi Form Pemesanan →</button>
+</div>
+
+<div class="footer">© 2025 CREVO — Creative Canva Solution · Universitas IPWIJA</div>
+
+<script>
+function openForm() {
+  openLink('https://docs.google.com/forms/d/e/1FAIpQLScv6JHkl7PFfMTAMECiYQ2z534us11cR3jXxJCu3Wr5VWgTig/viewform?usp=publish-editor');
+}
+</script>
